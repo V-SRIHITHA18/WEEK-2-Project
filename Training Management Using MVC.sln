@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrainingMvcApp", "TrainingMvcApp\TrainingMvcApp.csproj", "{3DB18FE9-31E5-4D8F-A4FD-7C11E6A5678A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFTrainingLibrary", "..\Zelis Training Portal using EF and MVC\EFTrainingLibrary\EFTrainingLibrary.csproj", "{B0104E7F-E270-D739-0122-2C4A66A7D722}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3DB18FE9-31E5-4D8F-A4FD-7C11E6A5678A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3DB18FE9-31E5-4D8F-A4FD-7C11E6A5678A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3DB18FE9-31E5-4D8F-A4FD-7C11E6A5678A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3DB18FE9-31E5-4D8F-A4FD-7C11E6A5678A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B0104E7F-E270-D739-0122-2C4A66A7D722}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0104E7F-E270-D739-0122-2C4A66A7D722}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0104E7F-E270-D739-0122-2C4A66A7D722}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0104E7F-E270-D739-0122-2C4A66A7D722}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2AFAA860-99C2-4E36-BE17-D037F374DCD8}
+	EndGlobalSection
+EndGlobal

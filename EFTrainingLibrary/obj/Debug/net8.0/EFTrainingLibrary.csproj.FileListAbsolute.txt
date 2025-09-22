@@ -1,0 +1,14 @@
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\bin\Debug\net8.0\EFTrainingLibrary.deps.json
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\bin\Debug\net8.0\EFTrainingLibrary.runtimeconfig.json
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\bin\Debug\net8.0\EFTrainingLibrary.dll
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\bin\Debug\net8.0\EFTrainingLibrary.pdb
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\obj\Debug\net8.0\EFTrainingLibrary.csproj.AssemblyReference.cache
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\obj\Debug\net8.0\EFTrainingLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\obj\Debug\net8.0\EFTrainingLibrary.AssemblyInfoInputs.cache
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\obj\Debug\net8.0\EFTrainingLibrary.AssemblyInfo.cs
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\obj\Debug\net8.0\EFTrainingLibrary.csproj.CoreCompileInputs.cache
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\obj\Debug\net8.0\EFTrainingLibrary.dll
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\obj\Debug\net8.0\refint\EFTrainingLibrary.dll
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\obj\Debug\net8.0\EFTrainingLibrary.pdb
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\obj\Debug\net8.0\EFTrainingLibrary.genruntimeconfig.cache
+C:\Day 1\Day 8\Zelis Training Portal using EF and MVC\EFTrainingLibrary\obj\Debug\net8.0\ref\EFTrainingLibrary.dll

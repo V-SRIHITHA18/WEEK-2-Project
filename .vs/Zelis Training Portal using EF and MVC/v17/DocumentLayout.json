@@ -1,0 +1,411 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\repos\\itrainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\repos\\itrainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\repos\\itraineerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\repos\\itraineerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\repos\\eftrainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\repos\\eftrainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\repos\\eftraineerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\repos\\eftraineerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\models\\trainee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\models\\trainee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\repos\\eftrainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\repos\\eftrainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\repos\\eftechnologyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\repos\\eftechnologyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\repos\\efemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\repos\\efemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\repos\\itrainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\repos\\itrainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\models\\zelistrainingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\models\\zelistrainingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\repos\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\repos\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\models\\technology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\models\\technology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\models\\trainingexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\models\\trainingexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|c:\\day 1\\day 8\\zelis training portal using ef and mvc\\eftraininglibrary\\repos\\itechnologyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23F04ED-99F5-4633-B213-55D4FB81B452}|EFTrainingLibrary\\EFTrainingLibrary.csproj|solutionrelative:eftraininglibrary\\repos\\itechnologyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052739_Initial4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EFTrainingLibrary\\Migrations\\20250919052739_Initial4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052457_Initial123.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EFTrainingLibrary\\Migrations\\20250919052457_Initial123.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052316_Initial123.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EFTrainingLibrary\\Migrations\\20250919052316_Initial123.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052108_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EFTrainingLibrary\\Migrations\\20250919052108_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052034_Initial12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EFTrainingLibrary\\Migrations\\20250919052034_Initial12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919051830_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EFTrainingLibrary\\Migrations\\20250919051830_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EFTraineeRepository.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\EFTraineeRepository.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Repos\\EFTraineeRepository.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\EFTraineeRepository.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Repos\\EFTraineeRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T09:16:58.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Trainee.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\Trainee.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Models\\Trainee.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\Trainee.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Models\\Trainee.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA1wCYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T04:38:06.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITraineeRepository.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\ITraineeRepository.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Repos\\ITraineeRepository.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\ITraineeRepository.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Repos\\ITraineeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:32:16.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ITrainingRepository.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\ITrainingRepository.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Repos\\ITrainingRepository.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\ITrainingRepository.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Repos\\ITrainingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:33:22.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EFTrainingRepository.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\EFTrainingRepository.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Repos\\EFTrainingRepository.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\EFTrainingRepository.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Repos\\EFTrainingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:46:32.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EFTrainerRepository.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\EFTrainerRepository.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Repos\\EFTrainerRepository.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\EFTrainerRepository.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Repos\\EFTrainerRepository.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:46:14.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EFTechnologyRepository.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\EFTechnologyRepository.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Repos\\EFTechnologyRepository.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\EFTechnologyRepository.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Repos\\EFTechnologyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T07:04:31.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EFEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\EFEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Repos\\EFEmployeeRepository.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\EFEmployeeRepository.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Repos\\EFEmployeeRepository.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAABwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:36:45.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Models\\Trainer.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\Trainer.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Models\\Trainer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T04:29:29.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Training.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\Training.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Models\\Training.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\Training.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Models\\Training.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T04:35:17.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITrainerRepository.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\ITrainerRepository.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Repos\\ITrainerRepository.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\ITrainerRepository.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Repos\\ITrainerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:32:58.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ZelisTrainingDBContext.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\ZelisTrainingDBContext.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Models\\ZelisTrainingDBContext.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\ZelisTrainingDBContext.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Models\\ZelisTrainingDBContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:10:02.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Repos\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\IEmployeeRepository.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Repos\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:28:28.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Technology.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\Technology.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Models\\Technology.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\Technology.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Models\\Technology.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T04:21:04.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TrainingException.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\TrainingException.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Models\\TrainingException.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\TrainingException.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Models\\TrainingException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:46:12.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Models\\Employee.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Models\\Employee.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Models\\Employee.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T04:17:22.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ITechnologyRepository.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\ITechnologyRepository.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Repos\\ITechnologyRepository.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Repos\\ITechnologyRepository.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Repos\\ITechnologyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:28:54.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20250919052739_Initial4.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052739_Initial4.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Migrations\\20250919052739_Initial4.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052739_Initial4.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Migrations\\20250919052739_Initial4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:27:39.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20250919052457_Initial123.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052457_Initial123.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Migrations\\20250919052457_Initial123.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052457_Initial123.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Migrations\\20250919052457_Initial123.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:24:58.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250919052316_Initial123.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052316_Initial123.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Migrations\\20250919052316_Initial123.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052316_Initial123.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Migrations\\20250919052316_Initial123.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:23:17.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250919052108_Initial.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052108_Initial.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Migrations\\20250919052108_Initial.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052108_Initial.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Migrations\\20250919052108_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:21:08.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20250919052034_Initial12.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052034_Initial12.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Migrations\\20250919052034_Initial12.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919052034_Initial12.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Migrations\\20250919052034_Initial12.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:20:34.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20250919051830_Initial.cs",
+              "DocumentMoniker": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919051830_Initial.cs",
+              "RelativeDocumentMoniker": "EFTrainingLibrary\\Migrations\\20250919051830_Initial.cs",
+              "ToolTip": "C:\\Day 1\\Day 8\\Zelis Training Portal using EF and MVC\\EFTrainingLibrary\\Migrations\\20250919051830_Initial.cs",
+              "RelativeToolTip": "EFTrainingLibrary\\Migrations\\20250919051830_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T05:18:30.578Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
